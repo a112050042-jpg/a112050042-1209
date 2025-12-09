@@ -1,0 +1,5 @@
+{
+  "name": "City Scenic Weather",
+  "description": "A visual weather dashboard combining real-time meteorological data with atmospheric city photography using a Neumorphic design style.",
+  "requestFramePermissions": []
+}
